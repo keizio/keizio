@@ -1,11 +1,11 @@
 # Alan
 
-Software engineer building developer tools and local-first applications.
+Product engineer. Payments, double-entry ledgers, desktop software. TypeScript and Rust.
 
 ## Focus
 
-Product engineering · TypeScript and Rust · local-first desktop apps ·
-data-heavy interfaces.
+Product engineering · TypeScript and Rust · payments and ledger systems ·
+local-first desktop apps.
 
 ## Selected work
 
