@@ -1,11 +1,10 @@
 # Alan
 
-Product engineer. Payments, double-entry ledgers, desktop software. TypeScript and Rust.
+I build payment systems and the desktop tools around them. TypeScript and Rust.
 
 ## Focus
 
-Product engineering · TypeScript and Rust · payments and ledger systems ·
-local-first desktop apps.
+Payments · double-entry ledgers · approvals · desktop apps · TypeScript and Rust.
 
 ## Selected work
 
